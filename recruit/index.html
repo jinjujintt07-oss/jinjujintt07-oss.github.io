@@ -4,6 +4,13 @@
 <meta name="claude:search" content="">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#05080a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="모집홍보팀">
+<script>(function(){try{var u=navigator.userAgent||'';if(/KAKAOTALK/i.test(u)&&!sessionStorage.getItem('kx')){sessionStorage.setItem('kx','1');location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(location.href)}}catch(e){}})();</script>
+
 <script>document.documentElement.classList.add('js')</script>
 <style>
 
@@ -124,3 +131,7 @@ const _go=go;go=function(n){const c=cur;_go(n);if(cur!==c){watch(cur);AMB=S[cur]
 setTimeout(()=>watch(cur),3000);
 Promise.all([FREADY,VREADY]).then(()=>go(0));setTimeout(()=>{if(cur<0)go(0)},2500);
 </script>
+<script>(function(){var d=document.documentElement,done=false;
+if(!matchMedia('(hover:none)').matches||!d.requestFullscreen)return;
+addEventListener('click',function(e){if(done||document.fullscreenElement)return;if(e.target.closest&&e.target.closest('button,#notes'))return;done=true;e.stopImmediatePropagation();e.preventDefault();
+d.requestFullscreen({navigationUI:'hide'}).then(function(){try{screen.orientation.lock('landscape').catch(function(){})}catch(x){}}).catch(function(){})},true)})();</script>
